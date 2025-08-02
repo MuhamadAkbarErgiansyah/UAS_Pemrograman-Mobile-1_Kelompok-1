@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <!-- Back Button -->
+        <ImageView
+            android:id="@+id/iv_back"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_gravity="start"
+            android:src="@drawable/buttonback"
+            android:contentDescription="Back" />
+
+        <!-- Title Text -->
+
+        <!-- Subtitle -->
+        <TextView
+            android:id="@+id/tv_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:lineSpacingExtra="4dp"
+            android:text="Forget\nPassword?"
+            android:textAlignment="center"
+            android:textColor="#4E1E0E"
+            android:textSize="36sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tv_subtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Please enter your Email Address"
+            android:textColor="#5D1F0F"
+            android:textSize="14sp"
+            android:layout_marginTop="8dp" />
+
+        <!-- Illustration -->
+        <ImageView
+            android:id="@+id/iv_illustration"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:layout_marginTop="24dp"
+            android:src="@drawable/lupapw"
+            android:contentDescription="Illustration" />
+
+        <!-- Section Title -->
+        <TextView
+            android:id="@+id/tv_choose_account"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Choose Your Account"
+            android:textColor="#4E1E0E"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp" />
+
+        <!-- Email Input -->
+        <EditText
+            android:id="@+id/et_email"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/button"
+            android:hint="Enter your email"
+            android:padding="16dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#EADBD3"
+            android:textSize="16sp" />
+
+        <!-- Phone Input -->
+        <EditText
+            android:id="@+id/et_phone"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/button"
+            android:hint="Enter your number phone"
+            android:padding="16dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#EADBD3"
+            android:textSize="16sp" />
+
+        <!-- Send Button -->
+        <Button
+            android:id="@+id/btn_send"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/button"
+            android:text="Send"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</ScrollView>

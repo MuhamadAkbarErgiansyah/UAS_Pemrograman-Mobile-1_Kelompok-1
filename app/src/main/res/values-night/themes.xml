@@ -1,0 +1,6 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.UAS_PemrogramanMobile" parent="Theme.Material3.DayNight.NoActionBar"></style>
+
+    <style name="Theme.UAS_PemrogramanMobile" parent="Base.Theme.UAS_PemrogramanMobile" />
+</resources>

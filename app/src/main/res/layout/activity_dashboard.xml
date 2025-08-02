@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <!-- Header -->
+    <LinearLayout
+        android:id="@+id/headerLayout"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal"
+        android:padding="12dp"
+        android:background="@color/white"
+        android:gravity="center_vertical"
+        android:elevation="4dp">
+
+        <EditText
+            android:id="@+id/etSearch"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:background="@drawable/textfield"
+            android:hint="Search"
+            android:padding="8dp"
+            android:textColor="@android:color/black"
+            android:textSize="14sp" />
+
+        <ImageView
+            android:id="@+id/icCart"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="8dp"
+            android:src="@drawable/troli"
+            android:contentDescription="Cart Icon" />
+    </LinearLayout>
+
+    <!-- Scrollable Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="60dp"
+        android:layout_marginBottom="60dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <!-- Banner -->
+            <ImageView
+                android:id="@+id/imgBanner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:adjustViewBounds="true"
+                android:contentDescription="Promo Banner"
+                android:scaleType="fitXY"
+                android:src="@drawable/banner" />
+
+            <!-- Semua Grid produk digabung -->
+            <GridLayout
+                android:id="@+id/gridProduk"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="2"
+                android:useDefaultMargins="true"
+                android:alignmentMode="alignMargins">
+
+                <!-- Produk 1 - 10 -->
+                <ImageView android:id="@+id/produk1" android:layout_width="0dp" android:layout_height="250dp" android:layout_columnWeight="1" android:scaleType="centerCrop" android:src="@drawable/kemeja" android:contentDescription="Produk 1" />
+                <ImageView android:id="@+id/produk2" android:layout_width="0dp" android:layout_height="250dp" android:layout_columnWeight="1" android:scaleType="centerCrop" android:src="@drawable/topib" android:contentDescription="Produk 2" />
+                <ImageView android:id="@+id/produk3" android:layout_width="0dp" android:layout_height="250dp" android:layout_columnWeight="1" android:scaleType="centerCrop" android:src="@drawable/kacamatah" android:contentDescription="Produk 3" />
+                <ImageView android:id="@+id/produk4" android:layout_width="0dp" android:layout_height="250dp" android:layout_columnWeight="1" android:scaleType="centerCrop" android:src="@drawable/crimsonb" android:contentDescription="Produk 4" />
+                <ImageView android:id="@+id/produk5" android:layout_width="0dp" android:layout_height="250dp" android:layout_columnWeight="1" android:scaleType="centerCrop" android:src="@drawable/celanaj" android:contentDescription="Produk 5" />
+                <ImageView android:id="@+id/produk6" android:layout_width="0dp" android:layout_height="250dp" android:layout_columnWeight="1" android:scaleType="centerCrop" android:src="@drawable/romperp" android:contentDescription="Produk 6" />
+                <ImageView android:id="@+id/produk7" android:layout_width="0dp" android:layout_height="250dp" android:layout_columnWeight="1" android:scaleType="centerCrop" android:src="@drawable/topim" android:contentDescription="Produk 7" />
+                <ImageView android:id="@+id/produk8" android:layout_width="0dp" android:layout_height="250dp" android:layout_columnWeight="1" android:scaleType="centerCrop" android:src="@drawable/k" android:contentDescription="Produk 8" />
+                <ImageView android:id="@+id/produk9" android:layout_width="0dp" android:layout_height="250dp" android:layout_columnWeight="1" android:scaleType="centerCrop" android:src="@drawable/rokm" android:contentDescription="Produk 9" />
+                <ImageView android:id="@+id/produk10" android:layout_width="0dp" android:layout_height="250dp" android:layout_columnWeight="1" android:scaleType="centerCrop" android:src="@drawable/classicw" android:contentDescription="Produk 10" />
+
+            </GridLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Bottom Navigation -->
+    <LinearLayout
+        android:id="@+id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_gravity="bottom"
+        android:orientation="horizontal"
+        android:background="@color/white"
+        android:weightSum="5"
+        android:elevation="8dp">
+
+        <!-- Navigasi 5 ikon -->
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:orientation="vertical" android:onClick="onNavClicked">
+            <ImageView android:layout_width="45dp" android:layout_height="47dp" android:src="@drawable/beranda" android:contentDescription="beranda" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:orientation="vertical" android:onClick="onNavClicked">
+            <ImageView android:layout_width="45dp" android:layout_height="47dp" android:src="@drawable/chat" android:contentDescription="chat"
+                android:id="@+id/bottomchat" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:orientation="vertical" android:onClick="onNavClicked">
+            <ImageView android:layout_width="45dp" android:layout_height="47dp" android:src="@drawable/tryon" android:contentDescription="tryon"
+                android:id="@+id/Bottomtry"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:orientation="vertical" android:onClick="onNavClicked">
+            <ImageView android:layout_width="45dp" android:layout_height="47dp" android:src="@drawable/wishlist" android:contentDescription="wishList"
+                android:id="@+id/botomwishlist"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:orientation="vertical" android:onClick="onNavClicked">
+            <ImageView android:layout_width="45dp" android:layout_height="47dp" android:src="@drawable/akun" android:contentDescription="akun"
+                android:id="@+id/bottomakun"/>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

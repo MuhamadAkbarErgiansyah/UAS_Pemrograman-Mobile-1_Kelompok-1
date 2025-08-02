@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <!-- Scrollable content -->
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/bottomBar"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:id="@+id/contentLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/title_cart"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Keranjang"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:padding="16dp" />
+
+            <!-- Semua itemmu -->
+            <!-- Dummy Item 1 -->
+            <LinearLayout
+                android:id="@+id/layoutItem1"
+                android:orientation="horizontal"
+                android:padding="8dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical">
+
+                <CheckBox android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <ImageView android:layout_width="64dp" android:layout_height="64dp" android:layout_marginStart="8dp" android:scaleType="centerCrop" android:background="@drawable/kacamatahitam"/>
+                <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="8dp">
+                    <TextView android:text="Kacamata" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <TextView android:text="Rp89.000" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <TextView android:text="Ukuran: M" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <EditText android:layout_width="48dp" android:layout_height="48dp" android:inputType="number" android:text="1" android:gravity="center" android:padding="8dp"/>
+                </LinearLayout>
+                <ImageButton
+                    android:id="@+id/btnDelete1"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:src="@android:drawable/ic_menu_delete"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="Hapus item 1" />
+            </LinearLayout>
+
+            <!-- Dummy Item 2 -->
+            <LinearLayout
+                android:id="@+id/layoutItem2"
+                android:orientation="horizontal"
+                android:padding="8dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical">
+
+                <CheckBox android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <ImageView android:layout_width="64dp" android:layout_height="64dp" android:layout_marginStart="8dp" android:scaleType="centerCrop" android:background="@drawable/crimsonbelle"/>
+                <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="8dp">
+                    <TextView android:text="Crimson Belle Dress" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <TextView android:text="Rp150.000" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <TextView android:text="Ukuran: L" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <EditText android:layout_width="48dp" android:layout_height="48dp" android:inputType="number" android:text="1" android:gravity="center" android:padding="8dp"/>
+                </LinearLayout>
+                <ImageButton
+                    android:id="@+id/btnDelete2"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:src="@android:drawable/ic_menu_delete"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="Hapus item 2" />
+            </LinearLayout>
+
+            <!-- Dummy Item 3 -->
+            <LinearLayout
+                android:id="@+id/layoutItem3"
+                android:orientation="horizontal"
+                android:padding="8dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical">
+
+                <CheckBox android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <ImageView android:layout_width="64dp" android:layout_height="64dp" android:layout_marginStart="8dp" android:scaleType="centerCrop" android:background="@drawable/celanajeanspendek"/>
+                <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="8dp">
+                    <TextView android:text="Celana Jeans Pendek" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <TextView android:text="Rp80.000" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <TextView android:text="Ukuran: M" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <EditText android:layout_width="48dp" android:layout_height="48dp" android:inputType="number" android:text="1" android:gravity="center" android:padding="8dp"/>
+                </LinearLayout>
+                <ImageButton
+                    android:id="@+id/btnDelete3"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:src="@android:drawable/ic_menu_delete"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="Hapus item 3" />
+            </LinearLayout>
+
+            <!-- Dummy Item 4 -->
+            <LinearLayout
+                android:id="@+id/layoutItem4"
+                android:orientation="horizontal"
+                android:padding="8dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical">
+
+                <CheckBox android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <ImageView android:layout_width="64dp" android:layout_height="64dp" android:layout_marginStart="8dp" android:scaleType="centerCrop" android:background="@drawable/romperputih"/>
+                <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="8dp">
+                    <TextView android:text="Romper Putih" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <TextView android:text="Rp100.000" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <TextView android:text="Ukuran: XL" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <EditText android:layout_width="48dp" android:layout_height="48dp" android:inputType="number" android:text="1" android:gravity="center" android:padding="8dp"/>
+                </LinearLayout>
+                <ImageButton
+                    android:id="@+id/btnDelete4"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:src="@android:drawable/ic_menu_delete"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="Hapus item 4" />
+            </LinearLayout>
+
+            <!-- Dummy Item 5 -->
+            <LinearLayout
+                android:id="@+id/layoutItem5"
+                android:orientation="horizontal"
+                android:padding="8dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical">
+
+                <CheckBox android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <ImageView android:layout_width="64dp" android:layout_height="64dp" android:layout_marginStart="8dp" android:scaleType="centerCrop" android:background="@drawable/topimotif"/>
+                <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="8dp">
+                    <TextView android:text="Topi Motif Pesawat" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <TextView android:text="Rp55.000" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <TextView android:text="Ukuran: M" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <EditText android:layout_width="48dp" android:layout_height="48dp" android:inputType="number" android:text="1" android:gravity="center" android:padding="8dp"/>
+                </LinearLayout>
+                <ImageButton
+                    android:id="@+id/btnDelete5"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:src="@android:drawable/ic_menu_delete"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="Hapus item 5" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Bottom bar tetap di bawah -->
+    <LinearLayout
+        android:id="@+id/bottomBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:background="#F9F9F9"
+        android:orientation="horizontal"
+        android:padding="12dp"
+        android:gravity="center_vertical">
+
+        <CheckBox
+            android:id="@+id/checkboxAll"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Semua"
+            android:textColor="#A19DA4"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tvTotalHarga"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Rp89.000"
+            android:textColor="#A19DA4"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:gravity="center_horizontal" />
+
+        <Button
+            android:id="@+id/btnBeli"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:text="Beli (1)"
+            android:textColor="@android:color/white"
+            android:backgroundTint="#000000"
+            android:layout_marginStart="8dp"
+            android:paddingHorizontal="24dp"
+            android:layout_gravity="end"
+            android:background="@drawable/rounded_black_button" />
+    </LinearLayout>
+</RelativeLayout>
